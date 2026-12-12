@@ -3,7 +3,7 @@
   "short_name": "Ideia Impressa PRO",
   "start_url": "../V4%202.html",
   "scope": "../",
-  "display": "browser",
+  "display": "standalone",
   "icons": [
     {
       "src": "icon-192.png",
